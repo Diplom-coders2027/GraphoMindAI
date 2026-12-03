@@ -16,7 +16,10 @@ HINT = (
 def predict(image):
     if image is None:
         return "Сначала загрузите фото."
-    return recognize(image)
+    try:
+        return recognize(image)
+    except FileNotFoundError as error:
+        return str(error)
 
 
 def clear():
