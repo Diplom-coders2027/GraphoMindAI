@@ -1,9 +1,5 @@
 """Обучение CRNN (CNN + BiLSTM + CTC) на Cyrillic Handwriting Dataset.
 
-Ожидаемая структура папки data/:
-    train.tsv, test.tsv   - строки вида "имя_файла.png<TAB>текст"
-    train/, test/         - сами картинки
-
 Запуск (из корня проекта):
     python src/train.py --epochs 1 --fraction 0.02     # быстрая проверка
     python src/train.py --epochs 30 --fraction 0.25    # эксперимент для таблицы

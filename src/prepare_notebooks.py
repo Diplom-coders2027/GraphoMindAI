@@ -19,8 +19,8 @@ from pathlib import Path
 
 from PIL import Image
 
-CATEGORY_IDS = {0}   # 0 = pupil_text (слова ученика); добавьте 1, 2, чтобы взять и комментарии
-MAX_TEXT_LEN = 40    # как в Cyrillic: фрагменты до 40 символов
+CATEGORY_IDS = {0}   
+MAX_TEXT_LEN = 40    # фрагменты до 40 символов
 MIN_SIDE = 8         # слишком маленькие вырезки пропускаем
 
 

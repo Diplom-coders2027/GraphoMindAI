@@ -10,10 +10,6 @@ try:
 except ImportError:
     from train import CRNN
  
- 
-# Какую модель использовать:
-#   "crnn_notebooks.pt"      школьные тетради (лучшая на тетрадях)
-#   "crnn_final.pt"          Cyrillic Handwriting
 MODEL_NAME = "crnn_notebooks.pt"
  
 MODEL_PATH = (
