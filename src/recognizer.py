@@ -10,7 +10,7 @@ try:
 except ImportError:
     from train import CRNN
  
-MODEL_NAME = "crnn_notebooks.pt"
+MODEL_NAME = "crnn_merged.pt"
  
 MODEL_PATH = (
     Path(__file__).resolve().parent.parent
