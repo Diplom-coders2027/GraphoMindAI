@@ -249,5 +249,5 @@ data_notebooks_crops/
 to_teacher/
 
 *.pt
-!trained_models/*.pt
+trained_models/*.pt
 !trained_models/results.csv

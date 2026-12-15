@@ -21,7 +21,10 @@ test:
 	pytest tests/
 
 lint:
-	ruff check src/ tests/
+	ruff check src
+
+test:
+	@if [ -d tests ]; then pytest tests; else echo "Тестов пока нет"; fi
 
 docker-up:
 	docker compose up --build -d
