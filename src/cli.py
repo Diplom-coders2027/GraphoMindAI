@@ -17,7 +17,11 @@ def main():
         print(f"Не удалось открыть изображение: {path}")
         sys.exit(1)
 
-    print(recognize(image))
+    try:
+        print(recognize(image))
+    except FileNotFoundError as error:
+        print(error)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
