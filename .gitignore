@@ -251,3 +251,4 @@ to_teacher/
 *.pt
 trained_models/*.pt
 !trained_models/results.csv
+data_merged/
